@@ -1,1 +1,15 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Profile",
+  "id": "https://raw.githubusercontent.com/simDB87/certificates-issuer/main/issuer-7NZPAyX1hAVIOrcdqvBIyLLSoN43-ob2.json",
+  "name": "Unitelma",
+  "url": "https://unitelma.it",
+  "email": "certificates@hrc.com",
+ "verification": {
+  "type": "hosted",
+  "allowedOrigins": [
+    "quinx-cert-platform-dev-unitelma-112808164809.europe-west8.run.app"
+  ]
+}
+}
 
