@@ -4,7 +4,7 @@
   "id": "https://raw.githubusercontent.com/simDB87/certificates-issuer/main/issuer-7NZPAyX1hAVIOrcdqvBIyLLSoN43-ob2.json",
   "name": "Unitelma",
   "url": "https://unitelma.it",
-  "email": "certificates@hrc.com",
+  "email": "certificates@unitelma.com",
  "verification": {
   "type": "hosted",
   "allowedOrigins": [
