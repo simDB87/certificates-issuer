@@ -5,7 +5,11 @@
   "name": "HRC",
   "url": "https://hrc.it",
   "email": "certificates@hrc.com",
-  "verification": {
-    "allowedOrigins": "quinx-cert-platform-112808164809.europe-west8.run.app"
-  }
+ "verification": {
+  "type": "hosted",
+  "allowedOrigins": [
+    "quinx-cert-platform-112808164809.europe-west8.run.app",
+    "quinx-cert-platform-dev-unitelma-112808164809.europe-west8.run.app"
+  ]
+}
 }
